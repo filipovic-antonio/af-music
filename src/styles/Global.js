@@ -11,6 +11,10 @@ export const GlobalStyles = styled.createGlobalStyle`
     margin: 0;
     padding: 0;
   }
+  html {
+    overflow-y: scroll;
+  }
+
   body {
     min-height: 100vh;
     font-family: ${({ theme }) => theme.fonts.poppins}, sans-serif;
